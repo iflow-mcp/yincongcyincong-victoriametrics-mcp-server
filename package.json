@@ -1,5 +1,5 @@
 {
-  "name": "@yincongcyincong/victoriametrics-mcp-server",
+  "name": "@iflow-mcp/victoriametrics-mcp-server",
   "version": "1.0.7",
   "description": "mcp server for victoriametrics",
   "type": "module",
@@ -19,7 +19,6 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.0.1",
     "@types/node-fetch": "^2.6.12",
-    "@yincongcyincong/victoriametrics-mcp-server": "^1.0.5",
     "node-fetch": "^3.3.2"
   },
   "devDependencies": {
